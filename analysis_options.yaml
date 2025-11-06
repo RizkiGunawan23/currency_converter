@@ -1,0 +1,67 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "build/**"
+  errors:
+    missing_required_param: error
+    missing_return: error
+    dead_code: warning
+    unused_import: warning
+    unnecessary_this: warning
+
+formatter:
+  trailing_commas: preserve
+
+linter:
+  rules:
+    # === Style & Consistency ===
+    prefer_single_quotes: true
+    always_use_package_imports: true
+    avoid_print: true
+    prefer_final_locals: true
+    prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_literals_to_create_immutables: true
+    unnecessary_const: true
+    unnecessary_new: true
+    avoid_redundant_argument_values: true
+    unnecessary_late: true
+
+    # === Null safety & typing ===
+    always_specify_types: false
+    avoid_dynamic_calls: true
+    avoid_null_checks_in_equality_operators: true
+    null_closures: true
+    avoid_types_as_parameter_names: true
+
+    # === Flutter best practices ===
+    use_key_in_widget_constructors: true
+    avoid_unnecessary_containers: true
+    sized_box_for_whitespace: true
+    prefer_const_declarations: true
+    prefer_final_fields: true
+    unnecessary_this: true
+
+    # === Performance & Safety ===
+    unnecessary_overrides: true
+    avoid_init_to_null: true
+    use_decorated_box: true
+    use_rethrow_when_possible: true
+    avoid_function_literals_in_foreach_calls: true
+    prefer_is_empty: true
+    prefer_is_not_empty: true
+
+    # === Readability & maintainability ===
+    sort_child_properties_last: true
+    sort_constructors_first: true
+    sort_unnamed_constructors_first: true
+    prefer_interpolation_to_compose_strings: true
+    unnecessary_string_interpolations: true
+    avoid_multiple_declarations_per_line: true
+    prefer_typing_uninitialized_variables: true
+    prefer_spread_collections: true
+    prefer_if_null_operators: true
+    unnecessary_brace_in_string_interps: true
